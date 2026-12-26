@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AdWatcher Overlay</string>
+    <string name="accessibility_service_label">AdWatcher Auto-Close Service</string>
+    <string name="accessibility_service_description">Detects finished in-game advertisements and automatically taps their Skip or Close button when enabled from the floating overlay.</string>
+    <string name="notification_channel_name">AdWatcher Floating Overlay</string>
+    <string name="notification_title">AdWatcher Overlay Active</string>
+    <string name="notification_text">Floating control panel is ready over your games.</string>
+    <string name="status_granted">Granted</string>
+    <string name="status_missing">Required</string>
+    <string name="btn_grant">Grant</string>
+    <string name="btn_launch_overlay">Start Floating Overlay</string>
+    <string name="btn_stop_overlay">Stop Floating Overlay</string>
+    <string name="btn_select_games">Choose Target Games</string>
+    <string name="overlay_watching">Watching</string>
+    <string name="overlay_paused">Paused</string>
+    <string name="overlay_close_now">Close Ad Now</string>
+    <string name="overlay_smart_mode">Smart Ad Mode</string>
+    <string name="overlay_aggressive_mode">Aggressive Mode</string>
+    <string name="overlay_auto_back">Auto-Back Store</string>
+    <string name="overlay_minimize">Hide</string>
+    <string name="overlay_stop">Stop</string>
+</resources>
